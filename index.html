@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Casa Verde Empório Natural</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-green-50 font-sans">
+  <!-- Header -->
+  <header class="bg-green-700 text-white p-6 shadow-md">
+    <div class="container mx-auto flex justify-between items-center">
+      <h1 class="text-2xl font-bold">Casa Verde Empório Natural</h1>
+      <nav>
+        <ul class="flex gap-6">
+          <li><a href="#sobre" class="hover:underline">Sobre</a></li>
+          <li><a href="#produtos" class="hover:underline">Produtos</a></li>
+          <li><a href="#contato" class="hover:underline">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="bg-green-100 py-16 text-center">
+    <h2 class="text-4xl font-bold text-green-700 mb-4">Bem-vindo ao Casa Verde</h2>
+    <p class="text-lg text-gray-700 mb-6">Seu empório natural com alimentos saudáveis, frescos e sustentáveis.</p>
+    <a href="#produtos" class="bg-green-700 text-white px-6 py-3 rounded-lg shadow hover:bg-green-800">Conheça nossos produtos</a>
+  </section>
+
+  <!-- Sobre -->
+  <section id="sobre" class="py-16 container mx-auto px-6">
+    <h3 class="text-3xl font-semibold text-green-700 mb-6">Sobre Nós</h3>
+    <p class="text-gray-700 leading-relaxed">
+      O <strong>Casa Verde Empório Natural</strong> nasceu com a missão de oferecer produtos saudáveis, naturais e de qualidade, valorizando a agricultura sustentável e o bem-estar dos nossos clientes. Trabalhamos com alimentos orgânicos, integrais e opções para todos os estilos de vida.
+    </p>
+  </section>
+
+  <!-- Produtos -->
+  <section id="produtos" class="bg-green-50 py-16">
+    <div class="container mx-auto px-6">
+      <h3 class="text-3xl font-semibold text-green-700 mb-10 text-center">Nossos Produtos</h3>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="bg-white rounded-xl shadow p-6 text-center">
+          <img src="https://via.placeholder.com/150" alt="Orgânicos" class="mx-auto mb-4 rounded">
+          <h4 class="text-xl font-semibold mb-2">Produtos Orgânicos</h4>
+          <p class="text-gray-600">Frutas, legumes e verduras fresquinhas, direto do campo para sua mesa.</p>
+        </div>
+        <div class="bg-white rounded-xl shadow p-6 text-center">
+          <img src="https://via.placeholder.com/150" alt="Integrais" class="mx-auto mb-4 rounded">
+          <h4 class="text-xl font-semibold mb-2">Integrais & Naturais</h4>
+          <p class="text-gray-600">Grãos, farinhas e sementes selecionadas para uma vida equilibrada.</p>
+        </div>
+        <div class="bg-white rounded-xl shadow p-6 text-center">
+          <img src="https://via.placeholder.com/150" alt="Bebidas" class="mx-auto mb-4 rounded">
+          <h4 class="text-xl font-semibold mb-2">Bebidas Saudáveis</h4>
+          <p class="text-gray-600">Sucos naturais, chás e opções sem adição de açúcares.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section id="contato" class="py-16 container mx-auto px-6">
+    <h3 class="text-3xl font-semibold text-green-700 mb-6">Entre em Contato</h3>
+    <p class="mb-6 text-gray-700">Quer saber mais? Fale com a gente!</p>
+    <form class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <input type="text" placeholder="Seu nome" class="p-3 border rounded">
+      <input type="email" placeholder="Seu e-mail" class="p-3 border rounded">
+      <textarea placeholder="Sua mensagem" rows="4" class="p-3 border rounded md:col-span-2"></textarea>
+      <button class="bg-green-700 text-white px-6 py-3 rounded-lg hover:bg-green-800 md:col-span-2">Enviar</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-green-700 text-white py-6 text-center">
+    <p>&copy; 2025 Casa Verde Empório Natural - Todos os direitos reservados.</p>
+  </footer>
+</body>
+</html>
